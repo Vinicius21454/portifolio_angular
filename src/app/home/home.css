@@ -2,11 +2,14 @@ body{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+     scroll-behavior: smooth;
 }
+
+/*Header*/
 
 .conteiner{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     align-items: center;
 }
 
@@ -14,24 +17,14 @@ body{
     color: #1B46C2;
 }
 
-.nav ul{
-    display: flex;
-    gap: 2rem;
-    align-items: center;
-        list-style-type: none;
-
+.segundo-titulo h2{
+    color: #1B46C2;
 }
+/*Fim do Header*/
 
-.nav ul a{
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-    list-style-type: none;
-    font-size: 1.2rem;
-    color: black;
-    font-weight: bold;
-}
+/*--------------------------------------------------------------------------------------------------*/
 
+/*Conteúdo Home*/
 section{
     background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
     padding-top: 4rem;
@@ -40,6 +33,7 @@ section{
 .conteudo-home{
     position: relative;
     color: white;
+    display: flex;
 }
 
 .titulo2{
@@ -54,8 +48,12 @@ section{
      margin-left: 0.1rem;    
 }
 
+.paragrafo span{
+    display: block;
+}
+
 .botao-contato{
-    margin-left: 0.3rem;
+    margin-left: 0.2rem;
 }
 
 .botao-contato button{
@@ -64,11 +62,222 @@ section{
     background-color: white;
     border: none;
     border-radius: 0.5rem;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     font-weight: bold;
     color: #1B46C2;
 }
 
+.minha-imagem img {
+  width: 260px;               
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 0px 15px rgba(0,0,0,0.7);
+  border-radius: 100%;
+  margin-left: 15rem;
+}
+
+/*Fim Conteudo Home*/
+
+/*--------------------------------------------------------------------------------------------------*/
+
+/*Início do sobre mim*/
 .titulo-sobre-mim{
     font-size: 1.4rem;
+    margin-left: 19.1rem;  
+    margin-top: 5rem;
 }
+
+.paragrafo-sobre-mim{
+    margin-left: 19.3rem;
+    font-size: 1.5rem;
+    
+}
+
+.paragrafo-sobre-mim p{
+    color: #7c7c7c;
+}
+
+.paragrafo-sobre-mim span{
+    display: block;
+}
+
+/*Fim Sobre mim*/
+
+/*--------------------------------------------------------------------------------------------------*/
+
+/*Início Area de atuação*/
+
+.titulo-area-atuacao{
+    font-size: 1.4rem;
+    margin-top: 6rem;
+    margin-left: 19.1rem; 
+    padding-top: 2rem;
+    display: flex;
+    align-items: center;
+}
+
+article{
+    background-color: #eeeeee;
+    padding-bottom: 4rem;
+}
+
+.paragrafo-area-atuacao{
+    font-size: 1.4rem;
+     margin-left: 19.3rem;
+    font-size: 1.5rem;
+}
+
+.paragrafo-area-atuacao p{
+    color: #7c7c7c;
+}
+
+/*Partes dos card*/
+
+.card{
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+
+.card1{
+    background-color: white;
+    width: 24rem;
+    height: 15rem;
+    border-radius: 1rem;
+    margin-top: 1rem; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
+}
+
+.icone{
+    background-color: #007BFF;
+    padding: 10px;            
+    margin-top: 1.5rem;
+    margin-left: 1rem;              
+    border-radius: 30%;      
+    color: white;             
+    font-size: 24px;          
+    display: inline-block;     
+        
+}
+.paragrafo-card h2{
+    margin-left: 1rem;
+}
+
+.paragrafo1-card span{
+    display: block;
+}
+
+.paragrafo1-card p{
+    padding-left: 1rem;
+     color: #7c7c7c;
+}
+
+/*Card2*/
+
+.card2{
+    background-color: white;
+    width: 24rem;
+    height: 15rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
+}
+
+.icone{
+    background-color: #007BFF;
+    padding: 10px;            
+    margin-top: 1.5rem;
+    margin-left: 1rem;              
+    border-radius: 30%;      
+    color: white;             
+    font-size: 24px;          
+    display: inline-block;     
+        
+}
+.paragrafo2-card h2{
+    margin-left: 1rem;
+}
+
+.paragrafo2-card span{
+    display: block;
+}
+
+.paragrafo2-card p{
+    padding-left: 1rem;
+     color: #7c7c7c;
+}
+
+/*Card3*/
+
+.card3{
+    background-color: white;
+    width: 24rem;
+    height: 15rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
+}
+
+.icone{
+    background-color: #007BFF;
+    padding: 10px;            
+    margin-top: 1.5rem;
+    margin-left: 1rem;              
+    border-radius: 30%;      
+    color: white;             
+    font-size: 24px;          
+    display: inline-block;     
+        
+}
+.paragrafo3-card h2{
+    margin-left: 1rem;
+}
+
+.paragrafo3-card span{
+    display: block;
+}
+
+.paragrafo3-card p{
+    padding-left: 1rem;
+     color: #7c7c7c;
+}
+
+
+/*Card4*/
+
+.card4{
+    background-color: white;
+    width: 24rem;
+    height: 15rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
+}
+
+.icone{
+    background-color: #007BFF;
+    padding: 10px;            
+    margin-top: 1.5rem;
+    margin-left: 1rem;              
+    border-radius: 30%;      
+    color: white;             
+    font-size: 24px;          
+    display: inline-block;     
+        
+}
+.paragrafo4-card h2{
+    margin-left: 1rem;
+}
+
+.paragrafo4-card span{
+    display: block;
+}
+
+.paragrafo4-card p{
+    padding-left: 1rem;
+     color: #7c7c7c;
+}
+
+
+
