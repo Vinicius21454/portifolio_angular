@@ -2,7 +2,7 @@ body{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-     scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 /*Header*/
@@ -73,7 +73,7 @@ section{
   border-radius: 1rem;
   box-shadow: 0 0px 15px rgba(0,0,0,0.7);
   border-radius: 100%;
-  margin-left: 15rem;
+  margin-left: 26rem;
 }
 
 /*Fim Conteudo Home*/
@@ -122,9 +122,9 @@ article{
 }
 
 .paragrafo-area-atuacao{
-    font-size: 1.4rem;
-     margin-left: 19.3rem;
     font-size: 1.5rem;
+    margin-left: 29.3rem;
+ 
 }
 
 .paragrafo-area-atuacao p{
@@ -135,10 +135,8 @@ article{
 
 .card{
     display: flex;
-    justify-content: space-around;
-   
+    justify-content: space-around;   
 }
-
 
 .card1{
     background-color: white;
@@ -149,7 +147,7 @@ article{
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
 }
 
-.icone{
+.icone1{
     background-color: #007BFF;
     padding: 10px;            
     margin-top: 1.5rem;
@@ -243,9 +241,7 @@ article{
      color: #7c7c7c;
 }
 
-
 /*Card4*/
-
 .card4{
     background-color: white;
     width: 24rem;
@@ -263,8 +259,7 @@ article{
     border-radius: 30%;      
     color: white;             
     font-size: 24px;          
-    display: inline-block;     
-        
+    display: inline-block;             
 }
 .paragrafo4-card h2{
     margin-left: 1rem;
@@ -276,8 +271,52 @@ article{
 
 .paragrafo4-card p{
     padding-left: 1rem;
-     color: #7c7c7c;
+    color: #7c7c7c;
 }
 
 
+/*Projetos*/
 
+.projetos{
+   
+    margin-top: 13rem;
+}
+
+.titulo-projetos{
+    font-size: 1.4rem;
+    margin-left: 19.1rem;
+}
+
+.paragrafo-projetos{
+    font-size: 1.5rem;
+    margin-left: 19.3rem;
+}
+
+.paragrafo-projetos p{
+    color: #7c7c7c; 
+}
+
+/*Card dos projetos*/
+
+
+.card-projetos{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 7rem;
+}
+
+.card-projeto1{
+    background-color: white;
+    width: 24rem;
+    height: 15rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);   
+}
+
+.card-projeto1 h3{
+    background-color: #007BFF;
+    padding: 3rem;
+    text-align: center;
+    margin-bottom: 0.4rem;
+ 
+}
