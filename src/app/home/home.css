@@ -1,0 +1,74 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.conteiner{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.titulo{
+    color: #1B46C2;
+}
+
+.nav ul{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+        list-style-type: none;
+
+}
+
+.nav ul a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: bold;
+}
+
+section{
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
+    padding-top: 4rem;
+}
+
+.conteudo-home{
+    position: relative;
+    color: white;
+}
+
+.titulo2{
+    margin-left: 18.8rem;
+    position: relative;
+    font-size: 1.4rem;
+    padding-bottom: 8rem;
+}
+
+.paragrafo {
+     display: block;
+     margin-left: 0.1rem;    
+}
+
+.botao-contato{
+    margin-left: 0.3rem;
+}
+
+.botao-contato button{
+    width: 14rem;
+    height: 3rem;
+    background-color: white;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1B46C2;
+}
+
+.titulo-sobre-mim{
+    font-size: 1.4rem;
+}
