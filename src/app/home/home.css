@@ -6,7 +6,6 @@ body{
 }
 
 /*Header*/
-
 .conteiner{
     display: flex;
     justify-content: space-evenly;
@@ -21,9 +20,7 @@ body{
     color: #1B46C2;
 }
 /*Fim do Header*/
-
 /*--------------------------------------------------------------------------------------------------*/
-
 /*Conteúdo Home*/
 section{
     background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
@@ -77,9 +74,7 @@ section{
 }
 
 /*Fim Conteudo Home*/
-
 /*--------------------------------------------------------------------------------------------------*/
-
 /*Início do sobre mim*/
 .titulo-sobre-mim{
     font-size: 1.4rem;
@@ -102,11 +97,8 @@ section{
 }
 
 /*Fim Sobre mim*/
-
 /*--------------------------------------------------------------------------------------------------*/
-
 /*Início Area de atuação*/
-
 .titulo-area-atuacao{
     font-size: 1.4rem;
     margin-top: 6rem;
@@ -132,7 +124,6 @@ article{
 }
 
 /*Partes dos card*/
-
 .card{
     display: flex;
     justify-content: space-around;   
@@ -147,8 +138,8 @@ article{
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);    
 }
 
-.icone1{
-    background-color: #007BFF;
+.icone{
+    background-color: #1B46C2;
     padding: 10px;            
     margin-top: 1.5rem;
     margin-left: 1rem;              
@@ -172,7 +163,6 @@ article{
 }
 
 /*Card2*/
-
 .card2{
     background-color: white;
     width: 24rem;
@@ -183,7 +173,7 @@ article{
 }
 
 .icone{
-    background-color: #007BFF;
+    background-color: #1B46C2;
     padding: 10px;            
     margin-top: 1.5rem;
     margin-left: 1rem;              
@@ -207,7 +197,6 @@ article{
 }
 
 /*Card3*/
-
 .card3{
     background-color: white;
     width: 24rem;
@@ -218,7 +207,7 @@ article{
 }
 
 .icone{
-    background-color: #007BFF;
+    background-color: #1B46C2;
     padding: 10px;            
     margin-top: 1.5rem;
     margin-left: 1rem;              
@@ -252,7 +241,7 @@ article{
 }
 
 .icone{
-    background-color: #007BFF;
+    background-color: #1B46C2;
     padding: 10px;            
     margin-top: 1.5rem;
     margin-left: 1rem;              
@@ -274,11 +263,8 @@ article{
     color: #7c7c7c;
 }
 
-
 /*Projetos*/
-
 .projetos{
-   
     margin-top: 13rem;
 }
 
@@ -297,26 +283,27 @@ article{
 }
 
 /*Card dos projetos*/
-
-
 .card-projetos{
     display: flex;
     justify-content: space-around;
     margin-top: 7rem;
+    
 }
 
 .card-projeto1{
-    background-color: white;
     width: 24rem;
     height: 15rem;
-    border-radius: 1rem;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);   
+    background: linear-gradient(to bottom, #1B46C2 40%, white 40%);
+    border-radius: 8px;
 }
 
-.card-projeto1 h3{
-    background-color: #007BFF;
-    padding: 3rem;
+.icone-card{
+    font-size: 2rem;
     text-align: center;
-    margin-bottom: 0.4rem;
- 
+    margin-top: 1rem;
+}
+
+.terceiro-titulo-projetos{
+    margin-left: 1rem;
+    padding-top: 1.5rem;
 }
