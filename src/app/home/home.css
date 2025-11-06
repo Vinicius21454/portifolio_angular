@@ -292,7 +292,7 @@ article{
 
 .card-projeto1{
     width: 24rem;
-    height: 15rem;
+    height: 16.5rem;
     background: linear-gradient(to bottom, #1B46C2 40%, white 40%);
     border-radius: 8px;
 }
@@ -300,10 +300,25 @@ article{
 .icone-card{
     font-size: 2rem;
     text-align: center;
-    margin-top: 1rem;
+    margin-top: 1.5rem;
 }
 
 .terceiro-titulo-projetos{
     margin-left: 1rem;
     padding-top: 1.5rem;
+}
+
+.paragrafo-card-forca p{
+    margin-left: 1rem;
+    color: #7c7c7c;
+}
+
+.botao-entrar button{
+   height: 2rem;
+   width: 6rem;
+   border-radius: 13px;
+   align-items: center;
+   margin-left: 8rem;
+   border: none;
+   background-color: #dadada;
 }
